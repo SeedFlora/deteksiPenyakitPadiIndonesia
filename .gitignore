@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Dataset (terlalu besar untuk GitHub)
+data/
+data_*/
+*.cache
+
+# Training outputs (terlalu besar)
+runs/
+results/*/weights/*.pt
+results/*/weights/*.pth
+*.log
+
+# Keep structure tapi ignore large files
+!results/.gitkeep
+!runs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+tmpclaude-*-cwd
+
+# Model checkpoints (terlalu besar)
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Kaggle
+.kaggle/
+kaggle.json
+
+# Claude Code temp files
+tmpclaude-*
+.claude/

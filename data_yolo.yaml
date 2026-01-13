@@ -1,0 +1,12 @@
+names:
+  0: blast
+  1: healthy
+  2: insect
+  3: leaf_folder
+  4: scald
+  5: stripes
+  6: tungro
+path: ../data
+test: test
+train: train
+val: val
